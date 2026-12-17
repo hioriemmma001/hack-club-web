@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #050510;
+    color: white;
+    font-family:  'DM Sans', sans-serif;
+}
+.navigate {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background-color: #070711;
+    background-image: 
+        radial-gradient(2px 2px at 20% 30%, white, transparent),
+        radial-gradient(2px 2px at 70% 20%, white, transparent),
+        radial-gradient(1px 1px at 40% 80%, white, transparent),
+        radial-gradient(2px 2px at 90% 60%, white, transparent),
+        radial-gradient(1px 1px at 10% 70%, white, transparent),
+        radial-gradient(2px 2px at 60% 50%, white, transparent);
+    background-size: 
+        250px 250px,
+        300px 300px,
+        200px 200px
+        350px 350px,
+        280px 280px,
+        400px 400px
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    position: relative;
+    z-index:2;
+}
+nav a {
+   color: #d8d8e5;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    transition: color 0.3s;
+}
+.content {
+    text-align: center;
+    padding-top: 180px;
+    position: relative;
+    z-index: 2;
+}
+.content h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(38px, 6vw, 72px);
+    font-weight: 600;
+    letter-spacing: -3px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+.content p {
+    font-size: 20px;
+    color: #aaaabb;
+}
+button{
+margin-top: 30px;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 30px;
+  background: #7664ff;
+  color: white;
+  cursor: pointer;
+}
+.description {
+    color: #b9b9ca;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 520px;
+    margin: auto;
+}
+  .about-section {
+    background-color: #050510;
+    color: #ffffff;
+    padding: 110px 8%;
+    position: relative;
+}
+
+.about-section .eyebrow {
+    color: #9b8cff;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.about-section h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(32px, 4.5vw, 52px);
+    margin-bottom: 18px;
+}
+
+.about-section p {
+    color: #b8b8cc;
+    max-width: 640px;
+    line-height: 1.6;
+}
+.navigate::after {
+    content: "";
+    position: absolute;
+    bottom: -80px;
+    left: 0;
+    width: 100%;
+    height: 160px;
+    background: linear-gradient(
+        to top,
+        transparent,
+        #5044ff,
+        #b34dff,
+        #ff6bd6,
+        #5044ff,
+        transparent
+    );
+    filter: blur(55px);
+    opacity: 0.8;
+    pointer-events: none;
+    z-index: 0;
+}
